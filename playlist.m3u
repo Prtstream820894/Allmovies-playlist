@@ -1,1 +1,34 @@
 #EXTM3U
+#ERROR: Target worker returned status 525
+#EXTINF:-1 tvg-logo="https://frontend-assets.clipsource.com/55632ffdb04e0/mtg-57288379c4f53/2025/06/17/68516bbb8d303_thumbnail.jpg" group-title="Sports",Viaplay sports
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?otrh4j62e18pufguie20/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk0-EdHD0l1RsUKSwO_5WZPL0HMv8b2W9Eee2Ibt8sag&s=10" group-title="Sports",Setanta sports 1
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?uvomd2hr1szuwutj1syz/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf1NNx6lJP3FwpnBpZqDvhxTZBYcC118TVBWsCQcNVNg&s=10" group-title="Sports",Go3 sports 1
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?0e98ki1dq8djf80loq01/index.m3u8
+#EXTINF:-1 tvg-logo="https://espnpressroom.com/wp-content/uploads/1/2012/09/ESPN3-Logo.jpg" group-title="Sports",ESPN 3
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?z750n3p8l1rs2l7bn2l6/index.m3u8
+#EXTINF:-1 tvg-logo="https://commercial.viaplaygroup.com/sites/viaplay-commercial/files/brands-and-products/vsport_sport1_logo_vert_rgb_pos_1270x270_2.jpg" group-title="Sports",V sports Premium
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?bcs45n5264dxt8hahwi1/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnzx7WbTvx1aI67e6T0V81TwDej0EINKZ6MlmmmdqNdqNmCwcJ8GTSszI&s=10" group-title="Sports",G golf 
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?l70ngg691crnvw766o8s/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjSrmfEUiDpajCxgsZJCZpDhg2PHE2a0goy4sMA-jOfvDCewXn8vKCFTg&s=10" group-title="Sports",palsat Sport fight
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?5x53kx8wv1su18xpx5dh/index.m3u8
+#EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/tnt-sports-premium4090.logowik.com.webp" group-title="Sports",TNT Sports Premium
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?uh4ezx8f627b02dh80d6/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRAgUlBnGdo7bkenosv2S9rRpVs1Hgkq-8c3xNaplWxA&s=10" group-title="Sports",Viju plus Sports
+https://prtstream-sports-channel.poonamchouhan076.workers.dev/?v61dqa17g72mtdbc9y8c/index.m3u8
+#EXTINF:-1 tvg-logo="https://img-enterr10.videostech.cloud/thumb?fn=5005_262026_vertical_9x16&w=360&h=540&platform=web&v=328.4" group-title="Entertainment",Dangal 2
+https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL/images/LOGO_HD/image.png" group-title="Entertainment",Dangal tv
+https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsG1iii9oJ0-z3ApcgFItUDrhrtRwe9IQXbzky5lMAzUhxwJSh3amxeDI&s=10" group-title="entertainment",Sony kal
+https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zoom.png" group-title="Music",Zoom music 
+https://dai.google.com/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+#EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Music_India.png" group-title="Music",Music India
+https://amg00416-amg00416c5-samsung-in-3259.playouts.now.amagi.tv/playlist/amg00416-travelxp-musicindia-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/e41d7120121fbc7f3fe1f07b30c737d2.png" group-title="Music",B4U Music 
+https://amg00877-amg00877c3-samsung-in-6976.playouts.now.amagi.tv/playlist/amg00877-b4unetworkeuropefast-b4umusic-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYTQzMmRkODUtZjQ2Ni00ZGZhLWIzZTEtOTMwZGMyMDIwYmM1XkEyXkFqcGc@._V1_FMjpg_UY720_.jpg" group-title="Movies",Jack &#038; Dil (2018)
+https://speedostream1.com/embed-dynqz4e6qqza.html
