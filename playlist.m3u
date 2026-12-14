@@ -1,5 +1,5 @@
 #EXTM3U
-#ERROR: [SEARCH_API] Failed in both modes -> Direct: Challenge (403) | Worker: Challenge (403)
+#ERROR: invalid json response body at https://calm-fog-6b07.poonamchouhan076.workers.dev/?site=https%3A%2F%2Fprmovies.institute%2Fwp-json%2Fwp%2Fv2%2Fposts%3Fsearch%3D%26per_page%3D15 reason: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
 #EXTINF:-1 tvg-logo="https://img.dge-prod.dicelaboratory.com/thumbnails/219027/original/latest.jpg" group-title="Sports",Sky sport 2 nz
 https://prtstream-sports-channel.poonamchouhan076.workers.dev/?hju4oxh37lu90y7qqip8/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZmQWNOUa3swzfgNmENFo9yxRIMhrpT8sq3pSaIZ7GxwgS2BsGehbg-Vo&s=10" group-title="Sports",QAZ Sport
